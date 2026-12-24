@@ -10,8 +10,8 @@ Vào **[bản phát hành mới nhất](../../releases/latest)** và chọn 1 tr
 
 | Gói tải | Dung lượng | Phù hợp cho |
 |---|---:|---|
-| **`FrameMiracle-v1.0.0-win64-full.zip`** *(Khuyên dùng)* | ~75–90 MB | Máy mới chưa cài FFmpeg — giải nén và chạy `FrameMiracle.exe` ngay |
-| **`FrameMiracle-v1.0.0-win64.exe`** | ~3.6 MB | Máy đã có sẵn `ffmpeg` trong `PATH` (hoặc cập nhật nhanh bản cũ) |
+| **`FrameMiracle-v1.0.1-win64-full.zip`** *(Khuyên dùng)* | ~88 MB | Máy mới chưa cài FFmpeg — giải nén và chạy `FrameMiracle.exe` ngay |
+| **`FrameMiracle-v1.0.1-win64.exe`** | ~3.6 MB | Máy đã có sẵn `ffmpeg` trong `PATH` (hoặc cập nhật nhanh bản cũ) |
 
 > **Yêu cầu hệ thống:** Windows 10/11 (64-bit), RAM từ 8 GB trở lên, có kết nối mạng (không bắt buộc card đồ họa rời).
 
